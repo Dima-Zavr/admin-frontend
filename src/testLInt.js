@@ -1,3 +1,3 @@
-const unusedVariable="hello"
-const message="Hello World"
-console.log(message)
+const unusedVariable = "hello";
+const message = "Hello World";
+console.log(message);
