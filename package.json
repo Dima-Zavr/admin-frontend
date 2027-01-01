@@ -8,7 +8,8 @@
         "build": "tsc -b && vite build",
         "lint": "eslint .",
         "preview": "vite preview",
-        "lint-staged": "lint-staged"
+        "lint-staged": "lint-staged",
+        "prepare": "husky"
     },
     "dependencies": {
         "react": "^19.3.1",
@@ -33,13 +34,12 @@
         "typescript-eslint": "^8.76.0",
         "vite": "^8.4.5"
     },
-    "husky": {
-        "hooks": {
-            "pre-commit": "lint-staged"
-        }
-    },
     "lint-staged": {
-        "*.{json,css,js,jsx,ts,tsx}": [
+        "*.{js,jsx,ts,tsx}": [
+            "eslint --fix",
+            "prettier --write"
+        ],
+        "*.{json,css}": [
             "prettier --write"
         ]
     }
