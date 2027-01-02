@@ -12,8 +12,12 @@
         "prepare": "husky"
     },
     "dependencies": {
+        "bootstrap": "^5.3.9",
+        "formik": "^2.4.9",
         "react": "^19.3.1",
-        "react-dom": "^19.3.1"
+        "react-dom": "^19.3.1",
+        "react-router-dom": "^7.18.8",
+        "yup": "^1.7.1"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",

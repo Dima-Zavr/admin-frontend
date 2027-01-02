@@ -1,12 +1,25 @@
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+
+import { Header } from "./pages/MainPage/Header.tsx";
+import { SignInPage } from "./pages/SignInPage/SignInPage.tsx";
+
+const router = createBrowserRouter([
+    {
+        path: "/",
+        element: <Header />,
+        children: [
+            {
+                path: "",
+                element: <></>
+            }
+        ]
+    },
+    {
+        path: "/signin",
+        element: <SignInPage />
+    }
+]);
+
 export const App = () => {
-
-    console.log("Hello world");
-    
-    return (
-        <div>
-            <h1>Hello World</h1>
-            <p>Test</p>
-        </div>
-    );
+    return <RouterProvider router={router} />;
 };
-
